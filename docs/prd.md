@@ -13,5 +13,5 @@ documentCounts:
 # Product Requirements Document - FairFace
 
 **Author:** Praneshram.s
-**Date:** 2026-05-12
-**version**2.0
+**Date:** 2026-05-13
+**version**2.1
