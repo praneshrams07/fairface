@@ -1,0 +1,32 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+fairface_env/
+
+# Local environment files
+.env
+.env.*
+
+# IDE and OS files
+.idea/
+.vscode/
+y/
+*.swp
+Thumbs.db
+.DS_Store
+
+# FairFace runtime outputs and downloaded assets
+detected_faces/
+eval_outputs/
+eval_outputs_smoke/
+*.pth
+*.pt
+*.ckpt
